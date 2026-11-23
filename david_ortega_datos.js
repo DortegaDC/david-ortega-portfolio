@@ -77,8 +77,9 @@
 								'imgs/carne/david_ortega_carne_06.jpg',
 								'imgs/carne/david_ortega_carne_07.jpg',
 								'imgs/carne/david_ortega_carne_08.jpg'],
-								['https://player.vimeo.com/video/99523209',
-								'https://player.vimeo.com/video/99800708']);
+								['videos/usado-carne-trabajando.mp4',
+								'videos/usado-carne.mp4',
+								'videos/usado-carne-galeria-jose-rincon.mp4']);
 	
 	proyectos['Muybrigde'] = new Proyecto('Muybrigde',
 								'Muybrigde',
@@ -96,8 +97,8 @@
 								'imgs/homenajemuy/davidortega_homenaje_muybrigde_10.jpg',
 								'imgs/homenajemuy/davidortega_homenaje_muybrigde_11.jpg',
 								'imgs/homenajemuy/davidortega_homenaje_muybrigde_12.jpg'],
-								['https://player.vimeo.com/video/87061296',
-								'https://player.vimeo.com/video/93117117']);
+								['videos/usado-muybridge-pequena-pirueta.mp4',
+								'videos/usado-muybridge-anatomia-salto.mp4']);
 	
 	proyectos['Atrapados'] = new Proyecto('Atrapados',
 								'Atrapados',
@@ -117,7 +118,7 @@
 								 'imgs/interruptus/david_ortega_interruptus_03.jpg',
 								 'imgs/interruptus/david_ortega_interruptus_04.jpg',
 								 'imgs/interruptus/david_ortega_interruptus_05.jpg'],
-								 []);
+								 ['videos/usado-interruptus.mp4']);
 								
 	proyectos['Palabras'] = new Proyecto('Palabras',
 								'Palabras',
@@ -139,7 +140,7 @@
 								 'imgs/contralapared/david_ortega_contralapared_03.jpg',
 								 'imgs/contralapared/david_ortega_contralapared_04.jpg',
 								 'imgs/contralapared/david_ortega_contralapared_05.jpg'],
-								 ['https://player.vimeo.com/video/87060634']);																
+								 ['videos/usado-contralapared.mp4']);																
 								
 	proyectos['PequenasBatallas'] = new Proyecto('PequenasBatallas',
 								'Pequenas batallas',
@@ -149,7 +150,7 @@
 								['imgs/pequenasbatallas/david_ortega_pequenasbatallas_01.jpg',
 								'imgs/pequenasbatallas/david_ortega_pequenasbatallas_02.jpg',
 								'imgs/pequenasbatallas/david_ortega_pequenasbatallas_03.jpg'],
-								 ['https://player.vimeo.com/video/57832061']);																								
+								 ['videos/usado-pequenas-batallas.mp4']);																								
 	
 	proyectos['InUtero'] = new Proyecto('InUtero',
 								'InUtero',
@@ -172,9 +173,9 @@
 								 'imgs/espejos/03.jpg',
 								 'imgs/espejos/04.jpg',
 								 'imgs/espejos/05.jpg'],
-								 ['https://player.vimeo.com/video/57795664',
-								 'https://player.vimeo.com/video/57776854',
-								 'https://player.vimeo.com/video/57775979']);										 							 								
+								 ['videos/usado-espejos-test.mp4',
+								 'videos/usado-espejos-muestra.mp4',
+								 'videos/usado-espejos-david-ortega.mp4']);										 							 								
 
 	/*proyectos['Ego'] = new Proyecto('Ego',
 								'Ego',
@@ -315,6 +316,7 @@
 			$(".videos").html(proyectos[idProyecto].cadenaVideos);
 		}
 		$(".video").filter(":first").attr("vidMostrado","true");	
+		detenerVideo();
 		$(".vidPresentado").hide();
 
 		var imgsProyectoSel = proyectos[idProyecto].imgs;
@@ -434,14 +436,25 @@
 	
 	function mostrarVideo(video){
 		$(".imgPresentada").hide();
-		$(".vidPresentado").attr("src",video);
+		var reproductor = $(".vidPresentado")[0];
+		reproductor.pause();
+		reproductor.src = video;
+		reproductor.load();
 		$(".vidPresentado").show();		
 	}
 	
 	function mostrarImagen(imagen){
+		detenerVideo();
 		$(".vidPresentado").hide();
 		$(".imgPresentada").attr("src",imagen).attr("alt",$(".nombreProyecto").text());
 		$(".imgPresentada").show();		
+	}
+
+	function detenerVideo(){
+		var reproductor = $(".vidPresentado")[0];
+		reproductor.pause();
+		reproductor.removeAttribute("src");
+		reproductor.load();
 	}
 	
 	function desactivaVideos(){

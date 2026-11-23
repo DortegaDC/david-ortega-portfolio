@@ -66,15 +66,15 @@ function Principal() {
 		
 		var anoSeleccionado = $(this).attr("enlace");
 		$(".proyectos").html(proyectosPorAno[anoSeleccionado]);	
-				
-		$(".proyecto").click(function seleccionProyecto(){
-			$(".proyecto").removeClass("seleccionado");
-			$(this).addClass("seleccionado");
-			mostrarProyecto($(this).attr("enlace"));		
-		});
 		
 		var proyectoSeleccionado = $(".proyecto").filter(":first").attr('enlace');		
 		mostrarProyecto(proyectoSeleccionado);		
+	});
+
+	$(".proyectos").on("click", ".proyecto", function seleccionProyecto(){
+		$(".proyecto").removeClass("seleccionado");
+		$(this).addClass("seleccionado");
+		mostrarProyecto($(this).attr("enlace"));		
 	});
 		
 	$( ".principal" ).hover( function() { 
@@ -86,20 +86,12 @@ function Principal() {
 							}
 				 );
 	
-	$(".proyecto").click(function seleccionProyecto(){
-		$(".proyecto").removeClass("seleccionado");
-		$(this).addClass("seleccionado");
-		mostrarProyecto($(this).attr("enlace"));		
-	});	
-	
-	$( ".proyecto" ).hover( function() { 
-							$(".proyecto").removeClass("preseleccionado");
-							$(this).addClass("preseleccionado");
-							}, 
-				   function() {
-							$(this).removeClass("preseleccionado");
-							}
-				 );
+	$(".proyectos").on("mouseenter", ".proyecto", function() {
+		$(".proyecto").removeClass("preseleccionado");
+		$(this).addClass("preseleccionado");
+	}).on("mouseleave", ".proyecto", function() {
+		$(this).removeClass("preseleccionado");
+	});
 				 
 	$( ".ano" ).hover( function() { 
 							$(".ano").removeClass("preseleccionado");
