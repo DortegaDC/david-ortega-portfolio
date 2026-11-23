@@ -1,0 +1,30 @@
+# Hosting and FrontPage metadata
+/_private/
+/_vti_*/
+/COPYRIGHT/
+/app/
+/cgi-bin/
+/david-ortega.com/
+
+# Legacy site and unused template assets
+/old/
+/assets/
+/images/
+/404.shtml
+/LICENSE.txt
+/_vti_inf.html
+/home.html
+/index_inicial.html
+/layout-styles.css
+/postinfo.html
+/redcoruna_parking.jpg
+/sample.html
+/sitemap.xml
+
+# Hosting-generated files and credentials
+**/.ftpquota
+**/error_log
+*.grp
+*.lck
+*.pwd
+*.roles

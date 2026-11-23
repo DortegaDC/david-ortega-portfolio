@@ -1,0 +1,318 @@
+	.davtodo {
+		background-color: #000;
+		color : white;
+		margin: 0;
+		min-height: 100vh;
+	}
+	
+	.davmenu {
+		float:left;
+		margin-top:2%;
+		height: 600px;
+		width: 280px;
+	}
+
+	.imgMenu {
+		top:15px;		
+		max-width: 100%;
+		height: auto;
+	}
+
+	.davcuerpo {
+		background-color: #000;
+	}
+
+	.davcabecera {	
+	}
+	
+	.opcionSel {				
+		font-size: large;
+	}
+	
+	.projectSel {
+		font-size: medium;
+	}
+
+		
+	
+	.anosSel {
+		font-size: medium;
+	}
+
+	.davcontenido {
+		margin-top: 2%;
+	}
+
+	.davPanelContenido {
+		position:fixed;
+		visibility:hidden;
+		top:75px;
+	}
+
+
+	.DOSeleccion {
+		font-family: Verdana, Geneva, sans-serif;
+		color: #666;
+		text-align: left;
+	}
+
+	.DOTitulo {
+		float: left;
+		font-family: Verdana, Geneva, sans-serif;
+		color: #FFF;
+		font-size: x-large;
+		text-align: left;
+		width: 50%;		
+	}
+
+	.DOSocial {
+		display : inline;
+	}
+	
+	.DOSociales	{
+		height:30px;	
+	}
+
+	@page { size: 20.999cm 29.699cm; margin-top: 2cm; margin-bottom: 2cm; margin-left: 2cm; margin-right: 2cm }
+	td, th { vertical-align:top; font-size:12pt;}	
+	ol, ul { margin:0; padding:0;}
+	li { list-style: none; margin:0; padding:0;}
+	li span.odfLiEnd { clear: both; line-height:0; width:0; height:0; margin:0; padding:0; }
+	span.footnodeNumber { padding-right:1em; }	
+	.T5 {
+		font-weight:bold;
+		font-size: 24px;
+		color: #9E9E9E;
+	}
+
+	.vinculo {
+		font-family: "Arial Black", Gadget, sans-serif;
+		color: #666;
+		text-align: right;
+	}
+
+	.seleccionado {
+		color: #FFF;
+	}
+	
+	.preseleccionado {
+		color: #AAA;
+	}
+	
+	.desplazadorIzq {	
+		float: left;
+		margin-right: 8%;
+		margin-top: 25%;
+	}
+	.desplazadorDer {	
+		float: left;
+		margin-left: 8%;
+		margin-top: 25%;
+	}
+	
+	.imgPresentada {	
+		float: left;
+		margin-left: 10%;
+	}	
+	
+	.vidPresentado {	
+		float: left;
+		margin-left: 10%;
+	}	
+	
+
+	.descripcionProyecto {
+		float: left;
+		width: 60%;
+		color: white;
+	}
+	
+	.Noticias {
+	}
+	
+	.bio {
+		float:left;
+		margin-top: 2%;
+	}
+	
+	.contenidoProyecto {
+		text-align: justify;
+	}
+	
+	.listaNoticias {
+		margin-left: 300px;
+		margin-top: 100px;
+	}
+	
+	.imagenNoticia {
+		float : left;
+		width: 15%;
+		margin-bottom: 5%;
+	}
+	
+	.tituloNoticia {
+		width: 90%;
+		font-weight: bold;
+		font-size: 20px;
+		color: #9E9E9E;
+	}
+	
+	.contenidoNoticia {
+		width: 70%;
+	}
+	
+	.proyecto {
+		cursor: pointer;
+		margin-left: 20px;
+	}
+	
+	.principal {
+		cursor: pointer;
+		margin-left: 20px;
+	}
+	
+	.imagen {
+		cursor: pointer;
+		margin-left: 20px;
+	}
+	
+	.video {
+		cursor: pointer;
+		margin-left: 20px;
+	}
+		
+	.anterior  {
+		cursor: pointer;
+		margin-left: 20px;
+	}
+	
+	.posterior {
+		cursor: pointer;
+		margin-left: 20px;
+	}
+	
+	.vidAnterior  {
+		cursor: pointer;
+		margin-left: 20px;
+	}
+	
+	.vidPosterior {
+		cursor: pointer;
+		margin-left: 20px;
+	}
+	
+	.ano {
+		cursor: pointer;
+		margin-left: 20px;
+	}
+	
+	.imagenes {
+		font-size: smaller;
+	}	
+	
+	.videos {
+		font-size: smaller;
+	}	
+	
+	.infoImgsVid  {
+		margin-left: 20px;
+	}
+
+	.listaNoticias {
+		display: flow-root;
+	}
+
+	.imagenNoticia img {
+		display: block;
+		max-width: 100%;
+		height: auto;
+	}
+
+	.imgPresentada {
+		max-width: 80%;
+		height: auto;
+	}
+
+	.vidPresentado {
+		max-width: 80%;
+	}
+
+	@media (max-width: 900px) {
+		.davmenu {
+			float: none;
+			height: auto;
+			margin: 1rem auto;
+		}
+
+		.davcuerpo {
+			margin: 0 1rem;
+		}
+
+		.principales,
+		.anos,
+		.proyectos {
+			display: flex;
+			flex-wrap: wrap;
+			gap: 0.75rem;
+		}
+
+		.principal,
+		.ano,
+		.proyecto {
+			margin-left: 0;
+		}
+
+		.davcabecera {
+			display: flex;
+			flex-wrap: wrap;
+			align-items: center;
+			gap: 0.75rem;
+		}
+
+		.DOTitulo {
+			float: none;
+			width: auto;
+			flex: 1 1 200px;
+		}
+
+		.DOSociales {
+			height: auto;
+		}
+
+		.listaNoticias {
+			margin: 2rem 0 0;
+		}
+
+		.imagenNoticia {
+			width: 100px;
+			margin: 0 1rem 1rem 0;
+		}
+
+		.tituloNoticia,
+		.contenidoNoticia {
+			width: auto;
+		}
+
+		.bio {
+			float: none;
+		}
+
+		.imgPresentada,
+		.vidPresentado {
+			float: none;
+			display: block;
+			width: 100%;
+			max-width: 100%;
+			height: auto;
+			margin: 1rem 0;
+		}
+
+		.imgPresentada {
+			touch-action: pan-y;
+		}
+
+		.descripcionProyecto {
+			float: none;
+			width: auto;
+		}
+	}
