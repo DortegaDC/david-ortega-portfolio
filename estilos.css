@@ -118,6 +118,9 @@
 	.vidPresentado {	
 		float: left;
 		margin-left: 10%;
+		max-width: 80%;
+		height: auto;
+		aspect-ratio: 16 / 9;
 	}	
 	
 
@@ -305,6 +308,10 @@
 			max-width: 100%;
 			height: auto;
 			margin: 1rem 0;
+		}
+
+		.vidPresentado {
+			aspect-ratio: 16 / 9;
 		}
 
 		.imgPresentada {
